@@ -52,9 +52,9 @@ Não funcionais:
    • O formato dos ficheiros de entrada e saída deve ser compatível com o Excel.
 
 (Plano)
-A aplicação será desenvolvida em dois versões:
-   1. Uma tradicional aplicação consola (tarefas 1 a 4).
-   2. Um serviço web e um conjunto de páginas HTML estáticas simples que permitam aos
+A aplicação será desenvolvida em duas versões:
+   -> Uma tradicional aplicação consola (tarefas 1 a 4).
+   -> Um serviço web e um conjunto de páginas HTML estáticas simples que permitam aos
       utilizadores interagirem com o serviço (tarefas 5 e 6).
 
 1. Configuração:
